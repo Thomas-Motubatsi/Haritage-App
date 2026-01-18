@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Heritage of South African Communities</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- GSAP CDN (optional — if offline, animations will be skipped) -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="header">
+    <div class="title">
+      <h1>Heritage Highlights — Selected South African Communities</h1>
+        <p>A concise, colorful guide to the cultural backgrounds and heritage of several South African language communities.</p>
+
+        <div class="overview">
+          <p>South African culture is a vibrant tapestry woven from many peoples, languages and histories. From indigenous traditions and African kingdoms to Indian, European and mixed-heritage influences, the nation's cultural landscape reflects centuries of exchange, resilience and creativity.</p>
+          <p>Music, dance, storytelling and communal ceremonies are central ways communities celebrate identity and pass knowledge between generations. Languages and dialects carry unique worldviews; crafts, beadwork, visual arts and textiles often encode social roles, histories and local aesthetics.</p>
+          <p>Contemporary South African culture continues to evolve — blending traditional forms with modern art, literature, film and cuisine. Despite a complex history, cultural practices remain a source of pride, solidarity and renewal, and they continue to shape daily life across the country.</p>
+        </div>
+    </div>
+    <div class="brand">Browse the gallery — click a card to learn more</div>
+  </div>
+
+  <main class="grid" aria-live="polite">
+
+    <article class="card" tabindex="0" data-id="zulu">
+      <img src="Zulu.jpg" alt="Zulu traditional dancers">
+      <div class="info">
+        <h3>isiZulu</h3>
+        <p>The Zulu are South Africa's largest ethnic group. Known for powerful oral traditions, beadwork, and energetic dances such as indlamu.</p>
+        <div class="actions"><button class="btn">Learn more</button></div>
+      </div>
+    </article>
+
+    <article class="card" tabindex="0" data-id="swati">
+      <img src="swati.jpg" alt="Swati cultural ceremony">
+      <div class="info">
+        <h3>siSwati</h3>
+        <p>Spoken in Eswatini and parts of South Africa. Swazi culture emphasises royal ceremonies and communal celebrations like the Reed Dance.</p>
+        <div class="actions"><button class="btn">Learn more</button></div>
+      </div>
+    </article>
+
+    <article class="card" tabindex="0" data-id="xhosa">
+      <img src="xhosa.jpg" alt="Xhosa singers">
+      <div class="info">
+        <h3>isiXhosa</h3>
+        <p>Celebrated for complex oral literature, choral music, and distinctive click consonants. Initiation rites and visual arts are central.</p>
+        <div class="actions"><button class="btn">Learn more</button></div>
+      </div>
+    </article>
+
+    <article class="card" tabindex="0" data-id="tsonga">
+      <img src="tsonga.jpg" alt="Tsonga dancers">
+      <div class="info">
+        <h3>Xitsonga (Tsonga)</h3>
+        <p>Found in Limpopo and Mpumalanga, Tsonga culture features wood carving, masks, rhythmic dances and rich musical traditions.</p>
+        <div class="actions"><button class="btn">Learn more</button></div>
+      </div>
+    </article>
+
+    <article class="card" tabindex="0" data-id="spedi">
+      <img src="spedi.jpg" alt="Sepedi community life">
+      <div class="info">
+        <h3>Sepedi (Pedi)</h3>
+        <p>Part of the Sotho-Tswana family, Sepedi culture includes beadwork, oral poetry, communal customs and initiation ceremonies.</p>
+        <div class="actions"><button class="btn">Learn more</button></div>
+      </div>
+    </article>
+
+    <article class="card" tabindex="0" data-id="sesotho">
+      <img src="sesotho.jpg" alt="Sesotho traditional cloth">
+      <div class="info">
+        <h3>Sesotho / Southern Sotho</h3>
+        <p>Associated with Lesotho and South African Basotho — known for patterned Basotho blankets, mokorotlo hats, and strong oral storytelling.</p>
+        <div class="actions"><button class="btn">Learn more</button></div>
+      </div>
+    </article>
+
+    <article class="card" tabindex="0" data-id="ndebele">
+      <img src="ndebele.jpg" alt="Ndebele painted house">
+      <div class="info">
+        <h3>isiNdebele</h3>
+        <p>Famous for painted houses and bold geometric patterns in murals and beadwork; visual art is central to identity.</p>
+        <div class="actions"><button class="btn">Learn more</button></div>
+      </div>
+    </article>
+
+    <article class="card" tabindex="0" data-id="tswana">
+      <img src="tswana.jpg" alt="Tswana cultural scene">
+      <div class="info">
+        <h3>Tswana / Setswana</h3>
+        <p>Setswana heritage includes cattle customs, communal leadership, music and storytelling that preserve local histories.</p>
+        <div class="actions"><button class="btn">Learn more</button></div>
+      </div>
+    </article>
+
+    <article class="card" tabindex="0" data-id="indian">
+      <img src="indian.jpg" alt="South African Indian community">
+      <div class="info">
+        <h3>South African Indian Heritage</h3>
+        <p>Contributions from Indian labourers and traders include culinary traditions, festivals like Diwali, and diverse linguistic heritage.</p>
+        <div class="actions"><button class="btn">Learn more</button></div>
+      </div>
+    </article>
+
+    <article class="card" tabindex="0" data-id="colored">
+      <img src="colored.jpg" alt="Cape Coloured cultural scene">
+      <div class="info">
+        <h3>Cape Coloured & Mixed-Heritage Communities</h3>
+        <p>Reflecting a history of cultural blending — diverse languages, music, and culinary fusions that are part of South Africa’s heritage.</p>
+        <div class="actions"><button class="btn">Learn more</button></div>
+      </div>
+    </article>
+
+  </main>
+
+  <div class="footer">Notes: short summaries for introductory use. For deeper study consult local community experts or academic sources.</div>
+
+  <!-- modal (hidden by default) -->
+  <div class="modal" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="backdrop"></div>
+    <div class="panel">
+      <button class="close" aria-label="Close">✕</button>
+      <img src="" alt="">
+      <div class="meta">
+        <h2>Title</h2>
+        <p>Full description will appear here when you open a card.</p>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
